@@ -1,0 +1,46 @@
+body{
+    background-color: #e6e6e6;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+/* Título */
+h1{
+    margin-top: 50px;
+    font-weight: bold;
+}
+
+/* Primera caja */
+.caja1{
+    width: 200px;
+    height: 100px;
+    margin: 50px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(to bottom, #4a4aff, #b3b3ff);
+
+    border-top: 10px solid red;
+    border-right: 10px solid blue;
+    border-bottom: 10px solid green;
+    border-left: 10px solid black;
+
+    border-radius: 15px;
+}
+
+/* Segunda caja */
+.caja2{
+    width: 200px;
+    height: 100px;
+    margin: 50px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: black;
+    color: white;
+
+    border: 8px solid;
+    border-image: linear-gradient(to right, hotpink, purple, blue) 1;
+}
